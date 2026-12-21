@@ -35,8 +35,8 @@
   "releaseName": "Smoke Tester 2.3.0",
   "assetName": "firmware-2.3.0.bin",
   "downloadUrl": "https://raw.githubusercontent.com/Vihten/TIRAS_Smoke_Tester_Updates/v2.3.0/release-assets/v2.3.0/firmware-2.3.0.bin",
-  "sizeBytes": 1691232,
-  "sha256": "9a1068b08f219dc1e8e361c27ada4bcb06ee7f715b04e7e6f787f2f35996bb16",
+  "sizeBytes": 1708256,
+  "sha256": "bd1f7c7c6fd1f46d2da542117750ee35fbd0dcb79eec087c1e023bf2ff50cccb",
   "flashPlan": [
     {
       "offset": "0x0",
@@ -63,8 +63,8 @@
       "offset": "0x10000",
       "assetName": "firmware-2.3.0.bin",
       "downloadUrl": "https://raw.githubusercontent.com/Vihten/TIRAS_Smoke_Tester_Updates/v2.3.0/release-assets/v2.3.0/firmware-2.3.0.bin",
-      "sizeBytes": 1691232,
-      "sha256": "9a1068b08f219dc1e8e361c27ada4bcb06ee7f715b04e7e6f787f2f35996bb16"
+      "sizeBytes": 1708256,
+      "sha256": "bd1f7c7c6fd1f46d2da542117750ee35fbd0dcb79eec087c1e023bf2ff50cccb"
     },
     {
       "offset": "0x370000",
@@ -80,8 +80,8 @@
     "releaseName": "Smoke Tester 2.3.0",
     "assetName": "firmware-2.3.0.bin",
     "downloadUrl": "https://raw.githubusercontent.com/Vihten/TIRAS_Smoke_Tester_Updates/v2.3.0/release-assets/v2.3.0/firmware-2.3.0.bin",
-    "sizeBytes": 1691232,
-    "sha256": "9a1068b08f219dc1e8e361c27ada4bcb06ee7f715b04e7e6f787f2f35996bb16",
+    "sizeBytes": 1708256,
+    "sha256": "bd1f7c7c6fd1f46d2da542117750ee35fbd0dcb79eec087c1e023bf2ff50cccb",
     "flashPlan": [
       {
         "offset": "0x0",
@@ -108,8 +108,8 @@
         "offset": "0x10000",
         "assetName": "firmware-2.3.0.bin",
         "downloadUrl": "https://raw.githubusercontent.com/Vihten/TIRAS_Smoke_Tester_Updates/v2.3.0/release-assets/v2.3.0/firmware-2.3.0.bin",
-        "sizeBytes": 1691232,
-        "sha256": "9a1068b08f219dc1e8e361c27ada4bcb06ee7f715b04e7e6f787f2f35996bb16"
+        "sizeBytes": 1708256,
+        "sha256": "bd1f7c7c6fd1f46d2da542117750ee35fbd0dcb79eec087c1e023bf2ff50cccb"
       },
       {
         "offset": "0x370000",
@@ -128,8 +128,8 @@
       "releaseName": "Smoke Tester 2.3.0",
       "assetName": "firmware-2.3.0.bin",
       "downloadUrl": "https://raw.githubusercontent.com/Vihten/TIRAS_Smoke_Tester_Updates/v2.3.0/release-assets/v2.3.0/firmware-2.3.0.bin",
-      "sizeBytes": 1691232,
-      "sha256": "9a1068b08f219dc1e8e361c27ada4bcb06ee7f715b04e7e6f787f2f35996bb16",
+      "sizeBytes": 1708256,
+      "sha256": "bd1f7c7c6fd1f46d2da542117750ee35fbd0dcb79eec087c1e023bf2ff50cccb",
       "flashPlan": [
         {
           "offset": "0x0",
@@ -156,8 +156,8 @@
           "offset": "0x10000",
           "assetName": "firmware-2.3.0.bin",
           "downloadUrl": "https://raw.githubusercontent.com/Vihten/TIRAS_Smoke_Tester_Updates/v2.3.0/release-assets/v2.3.0/firmware-2.3.0.bin",
-          "sizeBytes": 1691232,
-          "sha256": "9a1068b08f219dc1e8e361c27ada4bcb06ee7f715b04e7e6f787f2f35996bb16"
+          "sizeBytes": 1708256,
+          "sha256": "bd1f7c7c6fd1f46d2da542117750ee35fbd0dcb79eec087c1e023bf2ff50cccb"
         },
         {
           "offset": "0x370000",
@@ -171,5 +171,5 @@
     }
   },
   "schema": 3,
-  "sourceCommit": "4ad74396ebb2912b282447399d8c1a01c4e5966b"
+  "sourceCommit": "4945402f5fff311bdd95197220eb45c237f53e53"
 }
