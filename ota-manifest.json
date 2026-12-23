@@ -8,18 +8,18 @@
   },
   "notes": "Smoke Tester 2.3.0.\n- Передача пароля Wi-Fi з телефона більше не зависає: пристрій не блокує нову спробу, поки чекає на телефон.\n- Якщо підключитися до Wi-Fi не вдалося, застосунок отримує причину помилки, зокрема \"неправильний пароль\" замість \"час вичерпано\".\n- Плавне згасання обох світлодіодів під час вимкнення та переходу в зарядку.\n- Запуски, зроблені кнопкою до того, як телефон передав час (наприклад, після вимкнення живлення), тепер отримують правильну дату.\n- Пристрій зберігає до 128 користувачів із повним виглядом аватарів із телефона.\n- Якщо місця для нового користувача немає, його запуски записуються як \"Невідомий користувач\".\n- Користувачі та їхня статистика надійніше зберігаються, якщо живлення зникає під час запису.\n- Захист від глибокого розряду працює і тоді, коли картридж вийнято.\n- Обмеження 120 секунд безперервної роботи діє і після аварійної зупинки.\n- Пристрій зберігає пакет прошивки Twin Button, записаний по USB. На пристроях зі старою розміткою пам'яті для цього потрібна прошивка кабелем.",
   "twinButton": {
-    "version": "1.1.93",
+    "version": "1.1.94",
     "bin": {
-      "assetName": "twin-button-1.1.93.bin",
-      "downloadUrl": "https://github.com/Vihten/TIRAS_Smoke_Tester_Updates/releases/download/twin-v1.1.93/twin-button-1.1.93.bin",
-      "sizeBytes": 221104,
-      "sha256": "b6b67f629e053e18813e9083be751e698c86ee58adada2b046ea4c40702435ce"
+      "assetName": "twin-button-1.1.94.bin",
+      "downloadUrl": "https://github.com/Vihten/TIRAS_Smoke_Tester_Updates/releases/download/twin-v1.1.94/twin-button-1.1.94.bin",
+      "sizeBytes": 260252,
+      "sha256": "93aba3dadc59e09fb6f4f954d0b44ef106d7c7ec8c663dfb6c3337f97307d6b7"
     },
     "dat": {
-      "assetName": "twin-button-1.1.93.dat",
-      "downloadUrl": "https://github.com/Vihten/TIRAS_Smoke_Tester_Updates/releases/download/twin-v1.1.93/twin-button-1.1.93.dat",
+      "assetName": "twin-button-1.1.94.dat",
+      "downloadUrl": "https://github.com/Vihten/TIRAS_Smoke_Tester_Updates/releases/download/twin-v1.1.94/twin-button-1.1.94.dat",
       "sizeBytes": 14,
-      "sha256": "7f293f07bd7401f504bedf70aeb0712d6fb68acc847625275505cca8a8b3834f"
+      "sha256": "6c934f74c52458bb1a49c4b60cb318b6866d2c18b0650e02606ffd3d7e8a71e8"
     },
     "bootloader": {
       "version": "0.11.0-tiras24-erase-hold",
